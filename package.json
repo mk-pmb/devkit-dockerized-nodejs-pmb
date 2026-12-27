@@ -1,0 +1,32 @@
+{ "name": "devkit-dockerized-nodejs-pmb",
+  "version": "0.0.0",
+  "description": "An attempt to make my favorite node.js development workflows work with node.js confined to a docker sandbox.",
+  "keywords": [],
+
+  "author": "M.K. (https://github.com/mk-pmb)",
+  "homepage": "https://github.com/mk-pmb/devkit-dockerized-nodejs-pmb/#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mk-pmb/devkit-dockerized-nodejs-pmb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mk-pmb/devkit-dockerized-nodejs-pmb/issues"
+  },
+  "contributors": [],
+
+  "private": true, "license": "ISC",
+
+  "scripts": { "test": "elp && nodejs test/all.mjs" },
+  "directories": { "test": "test" },
+  "eslintConfig": { "extends": "nodejs-pmb",
+    "env": { "browser": true }
+  },
+
+  "dependencies": {
+  },
+  "devDependencies": {
+  },
+
+
+  "engines": { "bash": ">=5.0.0", "docker": ">=29.0.0" }
+}
