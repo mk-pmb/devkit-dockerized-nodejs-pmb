@@ -1,5 +1,5 @@
 { "name": "devkit-dockerized-nodejs-pmb",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "An attempt to make my favorite node.js development workflows work with node.js confined to a docker sandbox.",
   "keywords": [],
 
